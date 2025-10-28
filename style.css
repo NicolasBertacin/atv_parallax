@@ -28,8 +28,8 @@
 
 .natureza > h1{
     border: 2px solid white;
-    width: 800px;
-    padding-top: 50px;
+    width: 500px;
+    padding-top: 0;
     margin: 0 auto;
 }
 
@@ -64,8 +64,8 @@
 
 .praia > h1{
     border: 2px solid white;
-    width: 800px;
-    padding-top: 50px;
+    width: 190px;
+    padding-top: 0;
     margin: 0 auto;
 }
 .p_praia{
@@ -99,8 +99,8 @@
 
 .montanha > h1{
     border: 2px solid white;
-    width: 800px;
-    padding-top: 50px;
+    width: 250px;
+    padding-top: 0;
     margin: 0 auto;
 }
 
@@ -135,8 +135,8 @@
 
 .floresta > h1{
     border: 2px solid white;
-    width: 800px;
-    
+    width: 200px;
+    padding: 0;
     margin: 0 auto;
 }
 
